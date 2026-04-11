@@ -1,2 +1,2 @@
 # Math-plan
-An test app that takes you through engineering math
+A test app that takes you through engineering math
